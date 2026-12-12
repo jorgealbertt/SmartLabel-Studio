@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+INVENTARIO.xml
+**/INVENTARIO.xml
+build/
+dist/
+*.spec
+*.local.json
+config.json
+/catalogo_db.js
